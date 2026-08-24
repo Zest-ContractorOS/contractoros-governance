@@ -8,6 +8,10 @@ closed on ANY deviation — including probes that unexpectedly pass — so a
 weakened validator cannot slip through (read-only scope for the real tree;
 mutations touch disposable copies only).
 
+Also runs the oracle's schema_conformance_probes: read-only validation of
+embedded fixture records against a named schema in the real tree, compared
+to the oracle's expected VALID/INVALID result (no mutation, no subprocess).
+
 Exit 0 = all probes match the oracle; exit 1 = any deviation;
 exit 2 = environment failure.
 """
@@ -87,6 +91,18 @@ def run_probe(probe, fixtures, python_bin):
         return exit_ok and token_ok, proc.returncode, proc.stdout[-200:]
 
 
+def run_conformance_probe(probe, fixtures):
+    try:
+        import jsonschema
+    except ImportError:
+        return False, "ENVIRONMENT_FAILURE", "jsonschema is not importable; no fallback path exists"
+    schema = json.loads((ROOT / probe["schema"]).read_text(encoding="utf-8"))
+    record = fixtures[probe["fixture_group"]][probe["record_set"]][probe["record"]]
+    errors = [e.message for e in jsonschema.Draft202012Validator(schema).iter_errors(record)]
+    observed = "INVALID" if errors else "VALID"
+    return observed == probe["expected_result"], observed, "; ".join(errors)[:200]
+
+
 def main():
     python_bin = os.environ.get("PROBE_PYTHON", sys.executable)
     try:
@@ -104,9 +120,17 @@ def main():
         if not ok:
             deviations.append({"probe": probe["probe_id"], "exit": code, "tail": tail})
 
+    for probe in oracle.get("schema_conformance_probes", []):
+        ok, observed, detail = run_conformance_probe(probe, fixtures)
+        status = "MATCH" if ok else "DEVIATION"
+        print(f"{status}: {probe['probe_id']} (observed={observed}, expected={probe['expected_result']})")
+        if not ok:
+            deviations.append({"probe": probe["probe_id"], "observed": observed, "tail": detail})
+
     print(json.dumps({
         "result": "FAIL" if deviations else "PASS",
         "probe_count": len(oracle["probes"]),
+        "conformance_probe_count": len(oracle.get("schema_conformance_probes", [])),
         "deviation_count": len(deviations),
     }))
     return 1 if deviations else 0

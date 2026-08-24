@@ -33,5 +33,3939 @@
       "target_file": "docs/architecture/H1_B1A_G_GOVERNANCE_CORPUS_CLASSIFICATION.md",
       "operation": "git_rm_cached"
     }
+  },
+  "phase_authorization_conformance": {
+    "source_repository": "Zest-LeadGen/contractoros-california",
+    "source_head_sha": "85d2f268743e4a9689656eca7911a99d431f660e",
+    "source_path": "docs/project-control/authorizations/",
+    "vendored_at": "2026-08-24",
+    "lineage": "Vendored JSON-content-identical (re-serialized, parse-equal to source) for phase-authorization schema 1.2.0 conformance evidence (COSST 2026-08-24 nonconformance cure, product issue #154). Records PA-0001..PA-0029 are the complete authorization corpus at the source head SHA. negative_records are synthetic perturbations of PA-0028 that must FAIL 1.2.0 validation; they are test fixtures only, never authorizations.",
+    "records": {
+      "PA-0001": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0001",
+        "evidence_id": "issue-111-comment-5230073633",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 111,
+        "base_branch": "main",
+        "base_sha": "2f995df54dd4c5ede3046cd687ecd21be6a228f3",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-16",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0001.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "scripts/control/check_phase_authorization.py",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "scripts/control/tests/**",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "CODEOWNERS",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/RISK_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/phase_h2_h3_product_enforcement_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-009",
+            "pattern": "docs/project-control/state/governance-contract-pin.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-010",
+            "pattern": "scripts/control/check_forbidden_scope.py",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          ".github/workflows/**",
+          "scripts/continuity/**",
+          "docs/project-control/state/contractoros-state.yaml"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "CONTROL_SURFACE"
+        },
+        "supersession": {
+          "supersedes": [],
+          "revoked": false,
+          "revocation_evidence": null
+        }
+      },
+      "PA-0002": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0002",
+        "evidence_id": "issue-113-comment-5232806979",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 113,
+        "base_branch": "main",
+        "base_sha": "fabfa8f1d33dbc1d48e48f1395250800020f9347",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-16",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0002.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": ".github/workflows/control-gates.yml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": ".github/workflows/codeql.yml",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": ".github/workflows/dependency-review.yml",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/RISK_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/phase_h4a_h4b_ci_and_ruleset_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/continuity/**",
+          "scripts/control/check_*.py",
+          "docs/project-control/state/contractoros-state.yaml",
+          "policy/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "CI_CHANGE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "CONTROL_SURFACE"
+        },
+        "supersession": {
+          "supersedes": [],
+          "revoked": false,
+          "revocation_evidence": null
+        }
+      },
+      "PA-0003": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0003",
+        "evidence_id": "issue-118-comment-5233703034",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "cd6af16052af4e8cb75e86db2ea5ab466728fa81",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0003.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/phase_h5a_inventory_classification_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": ".github/workflows/control-gates.yml",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/continuity/**",
+          "scripts/control/check_*.py",
+          "docs/project-control/state/contractoros-state.yaml",
+          "policy/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "CI_CHANGE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "CONTROL_SURFACE"
+        },
+        "supersession": {
+          "supersedes": [],
+          "revoked": true,
+          "revocation_evidence": "superseded-by:PA-0009 (H5-D single-live-record consolidation) issue-118-comment-5233703034"
+        }
+      },
+      "PA-0004": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0004",
+        "evidence_id": "issue-118-comment-5233703034",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "c8006af8335b7164f6e55668f97aad03386bac12",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0004.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0003.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/AUTHORITY_AND_SUPERSESSION_INDEX.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/phase_h5b1_source_of_truth_map_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "docs/project-control/state/contractoros-state.yaml",
+          "policy/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "CONTROL_SURFACE"
+        },
+        "supersession": {
+          "supersedes": [],
+          "revoked": true,
+          "revocation_evidence": "superseded-by:PA-0009 (H5-D single-live-record consolidation) issue-118-comment-5233703034"
+        }
+      },
+      "PA-0005": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0005",
+        "evidence_id": "issue-118-comment-5233703034",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "a1aac8a670b536a9debfdd8857a16e2db4778a60",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0005.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "scripts/control/check_forbidden_scope.py",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "scripts/control/check_pr_contract.py",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/phase_h5b_control_hardening_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/RISK_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/continuity/**",
+          "scripts/control/check_phase_authorization.py",
+          "scripts/control/check_changed_files.py",
+          "docs/project-control/state/contractoros-state.yaml",
+          "policy/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "CONTROL_SURFACE"
+        },
+        "supersession": {
+          "supersedes": [],
+          "revoked": true,
+          "revocation_evidence": "superseded-by:PA-0009 (H5-D single-live-record consolidation) issue-118-comment-5233703034"
+        }
+      },
+      "PA-0006": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0006",
+        "evidence_id": "issue-118-comment-5233703034",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "fd09cbbb2d1db18f2f22271858e4c5c539d5b42d",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0006.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/phase_h5_state_reconciliation_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "CONTROL_SURFACE"
+        },
+        "supersession": {
+          "supersedes": [],
+          "revoked": true,
+          "revocation_evidence": "superseded-by:PA-0009 (H5-D single-live-record consolidation) issue-118-comment-5233703034"
+        }
+      },
+      "PA-0007": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0007",
+        "evidence_id": "issue-118-comment-5233703034",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "38499c806bf6a7f47b6389bac26f988822ab92bd",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0007.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/archive/**",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/phase_h5c_archive_move_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "docs/project-control/state/contractoros-state.yaml",
+          "policy/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [],
+          "revoked": true,
+          "revocation_evidence": "superseded-by:PA-0009 (H5-D single-live-record consolidation) issue-118-comment-5233703034"
+        }
+      },
+      "PA-0008": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0008",
+        "evidence_id": "issue-118-comment-5233703034",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "0f87c1a0026c26e0f10743542a8de1833aefa888",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0008.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/phase_post_h5c_reconciliation_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [],
+          "revoked": true,
+          "revocation_evidence": "superseded-by:PA-0009 (H5-D single-live-record consolidation) issue-118-comment-5233703034"
+        }
+      },
+      "PA-0009": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0009",
+        "evidence_id": "issue-118-comment-5233703034",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "59949ed758f8f5d6501e349e275d333a2cf4557a",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0009.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0003.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/authorizations/PA-0004.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/authorizations/PA-0005.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/authorizations/PA-0006.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/authorizations/PA-0007.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/authorizations/PA-0008.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "scripts/control/check_phase_authorization.py",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-009",
+            "pattern": "scripts/control/tests/test_phase_authorization.py",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-010",
+            "pattern": ".github/workflows/control-gates.yml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-011",
+            "pattern": "docs/project-control/phase_h5d_authorization_bootstrap_arming_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-012",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-013",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-014",
+            "pattern": "docs/project-control/RISK_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/continuity/**",
+          "docs/project-control/state/contractoros-state.yaml",
+          "policy/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "CI_CHANGE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "CONTROL_SURFACE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0003",
+            "PA-0004",
+            "PA-0005",
+            "PA-0006",
+            "PA-0007",
+            "PA-0008"
+          ],
+          "revoked": true,
+          "revocation_evidence": "superseded-by:PA-0010 (post-H5-D reconciliation) issue-118-comment-5233703034"
+        }
+      },
+      "PA-0010": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0010",
+        "evidence_id": "issue-118-comment-5233703034",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "32735ea16a0999688c626f8009b02d994d13d924",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0010.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0009.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/phase_post_h5d_reconciliation_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          ".github/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0009"
+          ],
+          "revoked": true,
+          "revocation_evidence": "superseded-by:PA-0011 (H6-A toolchain baseline) issue-118-comment-5235003178"
+        }
+      },
+      "PA-0011": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0011",
+        "evidence_id": "issue-118-comment-5235003178",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "93777cc2ca911ee9e4c35ed7a511fd7a6dd18dff",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0011.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0010.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "scripts/control/check_forbidden_scope.py",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": ".nvmrc",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/TOOLCHAIN.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/evidence/H6A_TOOLCHAIN_EVIDENCE.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/phase_h6a_toolchain_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-009",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-010",
+            "pattern": "docs/project-control/RISK_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-011",
+            "pattern": "apps/mobile/package.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-012",
+            "pattern": "apps/mobile/package-lock.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-013",
+            "pattern": "apps/web/package.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-014",
+            "pattern": "apps/web/package-lock.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-015",
+            "pattern": "docs/project-control/phase_h6a_dependency_pins_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "scripts/continuity/**",
+          "scripts/control/check_phase_authorization.py",
+          "policy/**",
+          ".github/**",
+          "docs/project-control/state/contractoros-state.yaml"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "PINNED_CHANGE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "CONTROL_SURFACE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0010"
+          ],
+          "revoked": true,
+          "revocation_evidence": "superseded-by:PA-0012 (post-H6-A reconciliation) issue-118-comment-5235003178"
+        }
+      },
+      "PA-0012": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0012",
+        "evidence_id": "issue-118-comment-5235003178",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "396d4a306752216eef216091e1e1b08982405172",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0012.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0011.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/phase_post_h6a_reconciliation_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/RISK_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          ".github/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD",
+          "DEPENDENCY_SECURITY_RISK_ACCEPTANCE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0011"
+          ],
+          "revoked": true,
+          "revocation_evidence": "superseded-by:PA-0013 (stress-run-3 corrections) issue-118-comment-5235003178"
+        }
+      },
+      "PA-0013": {
+        "schema_version": "1.1.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0013",
+        "evidence_id": "issue-118-comment-5235003178",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "1f493f6f56735683be354becc8837654d5793acd",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0013.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0012.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/evidence/H6A_TOOLCHAIN_EVIDENCE.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/RISK_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/phase_stress3_corrections_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-009",
+            "pattern": "scripts/control/stress/contractoros-st.workflow.js",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-010",
+            "pattern": ".gitignore",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-011",
+            "pattern": "scripts/control/tests/__pycache__/test_phase_authorization.cpython-314.pyc",
+            "change_kinds": [
+              "delete"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/control/*.py",
+          "scripts/continuity/**",
+          "policy/**",
+          ".github/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0012"
+          ],
+          "revoked": true,
+          "revocation_evidence": "superseded-by:PA-0014 (CODEOWNERS consolidation) issue-118-comment-5235003178"
+        }
+      },
+      "PA-0014": {
+        "schema_version": "1.1.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0014",
+        "evidence_id": "issue-118-comment-5235003178",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "6311937c91db6f6dc95ff4c7742bb52322e4ce43",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0014.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0013.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": ".github/CODEOWNERS",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "CODEOWNERS",
+            "change_kinds": [
+              "delete"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/phase_codeowners_consolidation_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/RISK_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          ".github/workflows/**",
+          "docs/project-control/state/contractoros-state.yaml"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "CONTROL_SURFACE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0013"
+          ],
+          "revoked": true,
+          "revocation_evidence": "superseded-by:PA-0015 (H6-B.1 control hardening) issue-118-comment-5235003178"
+        }
+      },
+      "PA-0015": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0015",
+        "evidence_id": "issue-118-comment-5235003178",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "3e99f7dc7730b12b6e87fe68ba8f5d2852b953f0",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0015.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0014.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "scripts/control/check_pr_contract.py",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "scripts/control/check_manifest_pins.py",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "scripts/control/tests/test_manifest_pins.py",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": ".github/workflows/control-gates.yml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": ".github/workflows/web-ci.yml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": ".github/workflows/mobile-ci.yml",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-009",
+            "pattern": "docs/project-control/phase_h6b1_control_hardening_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-010",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-011",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-012",
+            "pattern": "docs/project-control/RISK_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/continuity/**",
+          "scripts/control/check_phase_authorization.py",
+          "policy/**",
+          "docs/project-control/state/contractoros-state.yaml"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "CI_CHANGE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "CONTROL_SURFACE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0014"
+          ],
+          "revoked": true,
+          "revocation_evidence": "superseded-by:PA-0016 (post-H6-B.1 reconciliation) issue-118-comment-5235003178"
+        }
+      },
+      "PA-0016": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0016",
+        "evidence_id": "issue-118-comment-5235003178",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "3a2df46b848475bba246aece3f4c7861c461e7e7",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0016.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0015.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/phase_post_h6b1_reconciliation_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          ".github/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0015"
+          ],
+          "revoked": true,
+          "revocation_evidence": "superseded-by:PA-0017 (H6-B.2 test layers pre-authorization) issue-118-comment-5235003178"
+        }
+      },
+      "PA-0017": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0017",
+        "evidence_id": "issue-118-comment-5235003178",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "a0993e3eaab31f8ab3268cc2fbc74f9198a84b25",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0017.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0016.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/phase_h6b2a_pre_authorization_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/RISK_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "apps/web/package.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "apps/web/package-lock.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-009",
+            "pattern": "apps/mobile/package.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-010",
+            "pattern": "apps/mobile/package-lock.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-011",
+            "pattern": "apps/web/eslint.config.js",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-012",
+            "pattern": "apps/mobile/eslint.config.js",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-013",
+            "pattern": "apps/web/test/data-invariants.test.js",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-014",
+            "pattern": "apps/mobile/test/data-invariants.test.js",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-015",
+            "pattern": "docs/project-control/phase_h6b2_test_layers_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-016",
+            "pattern": "docs/project-control/evidence/H6B2_TEST_LAYER_EVIDENCE.md",
+            "change_kinds": [
+              "add"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "scripts/**",
+          ".github/**",
+          "policy/**",
+          "docs/project-control/state/contractoros-state.yaml",
+          "apps/web/src/**",
+          "apps/mobile/src/**",
+          "apps/mobile/App.js"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NEW_DEPENDENCY",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0016"
+          ],
+          "revoked": true,
+          "revocation_evidence": "superseded-by:PA-0018 (H5+H6 closeout) issue-118-comment-5235003178"
+        }
+      },
+      "PA-0018": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0018",
+        "evidence_id": "issue-118-comment-5235003178",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 118,
+        "base_branch": "main",
+        "base_sha": "e38cdf7e860f256b7c6eb065a395c469ab6df3e8",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-23",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0018.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0017.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": ".github/workflows/web-ci.yml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": ".github/workflows/mobile-ci.yml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/TOOLCHAIN.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/evidence/H6B2_TEST_LAYER_EVIDENCE.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/phase_h6_closeout_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-009",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-010",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-011",
+            "pattern": "docs/project-control/RISK_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          ".github/workflows/control-gates.yml",
+          ".github/CODEOWNERS"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "ARCHITECTURE_THRESHOLD"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "CI_CHANGE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0017"
+          ],
+          "revoked": false,
+          "revocation_evidence": null
+        }
+      },
+      "PA-0019": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0019",
+        "evidence_id": "issue-137-comment-5238006617",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 137,
+        "base_branch": "main",
+        "base_sha": "3310052bd2af774cd124edc41f723c64facb4c10",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-24",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0019.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/evidence/H7A1_SECURITY_POSTURE_INVENTORY.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/THREAT_MODEL_H7A.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/phase_h7a_1_security_inventory_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/RISK_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          "content/**",
+          ".github/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [],
+          "revoked": true,
+          "revocation_evidence": "Superseded by PA-0020 (H7A-2 bootstrap; H7A-1 merged as PR #138, merge commit 5c6227505540e2273c438c284069c8aba095f879)"
+        }
+      },
+      "PA-0020": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0020",
+        "evidence_id": "issue-137-comment-5238006617",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 137,
+        "base_branch": "main",
+        "base_sha": "5c6227505540e2273c438c284069c8aba095f879",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-24",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0020.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0019.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "SECURITY.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "CONTRIBUTING.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/INCIDENT_RESPONSE_AND_VULNERABILITY_TRIAGE_POLICY.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": ".github/CODEOWNERS",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/phase_h7a_2_policy_docs_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-009",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-010",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          "content/**",
+          ".github/workflows/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0019"
+          ],
+          "revoked": true,
+          "revocation_evidence": "Superseded by PA-0023 (H7A-3 bootstrap; H7A-2 merged as PR #139; base advanced through PRs #140/#142 to 1f67dc9)"
+        }
+      },
+      "PA-0021": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0021",
+        "evidence_id": "issue-70-comment-5243066365",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 70,
+        "base_branch": "main",
+        "base_sha": "12977aa826114fac263dd05c1f4b4e40b95762a6",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-24",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0021.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/AUTHORITY_AND_SUPERSESSION_INDEX.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/phase_governance_corrections_52_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          "content/**",
+          ".github/**",
+          "docs/project-control/state/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "owner_directed_disclosed_nonindependent",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [],
+          "revoked": true,
+          "revocation_evidence": "Closed by PA-0028 bootstrap under owner authority-chain reconciliation issue-70-comment-5247694567 (2026-08-11)"
+        }
+      },
+      "PA-0022": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0022",
+        "evidence_id": "issue-141-comment-5244203111",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 141,
+        "base_branch": "main",
+        "base_sha": "c27d93edb35becd032b8da61aeee3fa9513a3c22",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-24",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0022.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/PRODUCT_DEVELOPMENT_SOURCE_OF_TRUTH.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "README.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "AGENTS.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/PROGRAM_CONSTITUTION.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/PROJECT_IMPLEMENTATION_ROADMAP.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/RED_TEAM_CONTINUITY_ARCHITECTURE.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/RED_TEAM_STARTUP_PACKET_SPEC.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-009",
+            "pattern": "docs/project-control/AUTHORITY_AND_SUPERSESSION_INDEX.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-010",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-011",
+            "pattern": "SECURITY.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-012",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-013",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-014",
+            "pattern": "docs/project-control/phase_post_h5_reconciliation_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          "content/**",
+          ".github/**",
+          "docs/archive/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "opus5_read_only_exact_head_independent_leg",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [],
+          "revoked": false,
+          "revocation_evidence": null
+        }
+      },
+      "PA-0023": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0023",
+        "evidence_id": "issue-137-comment-5238006617",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 137,
+        "base_branch": "main",
+        "base_sha": "1f67dc93178e9d4231f899369b179077a883bc2e",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-24",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0023.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0020.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": ".github/dependabot.yml",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": ".github/workflows/dependency-review.yml",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/evidence/H7A3_SCANNING_EVIDENCE.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/phase_h7a_3_scanning_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-009",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          "content/**",
+          "docs/archive/**",
+          ".github/workflows/control-gates.yml",
+          ".github/workflows/codeql.yml",
+          ".github/workflows/web-ci.yml",
+          ".github/workflows/mobile-ci.yml",
+          ".github/CODEOWNERS"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "opus5_read_only_exact_head_independent_leg",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "CI_CHANGE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0020"
+          ],
+          "revoked": true,
+          "revocation_evidence": "Superseded by PA-0025 (H7A-4 bootstrap; H7A-3 merged as PR #143; base advanced through PR #148 to ff2400e)"
+        }
+      },
+      "PA-0024": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0024",
+        "evidence_id": "issue-144-comment-5245410500",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 144,
+        "base_branch": "main",
+        "base_sha": "3fb3d4d3b16d7735a14d19f24dcfe2978d8a0ed7",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-24",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0024.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/evidence/P0_RECON_CLOSEOUT_ACCURACY_CORRECTION.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/evidence/RECON2_STALE_AUTHORITY_CLASSIFICATION.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/phase_p0_recon_2_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/AI_DEVELOPMENT_OPERATING_MODEL.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/ASSUMPTION_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/AUTHORITY_AND_SUPERSESSION_INDEX.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/AUTOMATION_PHASE_ROADMAP.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-009",
+            "pattern": "docs/project-control/CONTRACTOROS_DESIGN_DECISIONS.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-010",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-011",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-012",
+            "pattern": "docs/project-control/HANDOFF_PLAYBOOK.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-013",
+            "pattern": "docs/project-control/KNOWN_GAPS_AND_NON_GOALS.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-014",
+            "pattern": "docs/project-control/LOW_RISK_LANE_POLICY.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-015",
+            "pattern": "docs/project-control/MODEL_PROVIDER_COST_GOVERNANCE.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-016",
+            "pattern": "docs/project-control/OWNER_DECISION_REGISTER.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-017",
+            "pattern": "docs/project-control/PRODUCT_DEVELOPMENT_SOURCE_OF_TRUTH.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-018",
+            "pattern": "docs/project-control/PROJECT_FOUNDATION.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-019",
+            "pattern": "docs/project-control/PROJECT_VISION_AND_PHASE_TRACKER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-020",
+            "pattern": "docs/project-control/PROMPT_CONVENTION.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-021",
+            "pattern": "docs/project-control/RED_TEAM_CONTINUITY_ARCHITECTURE.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-022",
+            "pattern": "docs/project-control/RED_TEAM_FINDINGS_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-023",
+            "pattern": "docs/project-control/RED_TEAM_OPERATING_PROTOCOL.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-024",
+            "pattern": "docs/project-control/RED_TEAM_STARTUP_PACKET_SPEC.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-025",
+            "pattern": "docs/project-control/RED_TEAM_STATE_MACHINE.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-026",
+            "pattern": "docs/project-control/REQUIREMENTS_TRACEABILITY_MATRIX.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-027",
+            "pattern": "docs/project-control/RISK_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-028",
+            "pattern": "docs/project-control/SOURCE_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-029",
+            "pattern": "docs/project-control/THREAT_MODEL_H7A.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-030",
+            "pattern": "docs/project-control/WORKFLOW_AUTOMATION_COMMAND_PACK.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-031",
+            "pattern": "docs/project-control/WORKFLOW_AUTOMATION_TARGET_STATE.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-032",
+            "pattern": "docs/project-control/WORKFLOW_OPERATOR_RUNBOOK.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-033",
+            "pattern": "docs/project-control/contractoros_project_control_recovery.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-034",
+            "pattern": "docs/project-control/evidence/H7A3_SCANNING_EVIDENCE.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-035",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-036",
+            "pattern": "docs/project-control/VALIDATION_TASKS.md",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          "content/**",
+          ".github/**",
+          "docs/archive/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "opus5_read_only_exact_head_independent_leg",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [],
+          "revoked": false,
+          "revocation_evidence": null
+        }
+      },
+      "PA-0025": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0025",
+        "evidence_id": "issue-137-comment-5238006617",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 137,
+        "base_branch": "main",
+        "base_sha": "ff2400e32fd17385f7828a76e7369438cc361fec",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-24",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0025.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/evidence/H7A4_WORKFLOW_HARDENING_EVIDENCE.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/phase_h7a_4_workflow_hardening_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/authorizations/PA-0023.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": ".github/workflows/codeql.yml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": ".github/workflows/control-gates.yml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": ".github/workflows/mobile-ci.yml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": ".github/workflows/web-ci.yml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-009",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-010",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-011",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-012",
+            "pattern": "scripts/control/__pycache__/check_forbidden_scope.cpython-314.pyc",
+            "change_kinds": [
+              "delete"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "policy/**",
+          "content/**",
+          "docs/archive/**",
+          ".github/CODEOWNERS",
+          ".github/dependabot.yml",
+          ".github/workflows/dependency-review.yml",
+          "scripts/control/*.py",
+          "scripts/continuity/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "opus5_read_only_exact_head_independent_leg",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "CI_CHANGE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0023"
+          ],
+          "revoked": true,
+          "revocation_evidence": "Superseded by PA-0026 (H7A-5 closeout bootstrap; H7A-4 merged as PR #149, main 945031a)"
+        }
+      },
+      "PA-0026": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0026",
+        "evidence_id": "issue-137-comment-5238006617",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 137,
+        "base_branch": "main",
+        "base_sha": "945031a11ca9a2c2d24f71ef4121e4a1a67db04e",
+        "lane": "Control / Infrastructure",
+        "expiry": "2026-08-24",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0026.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/evidence/H7A5_CLOSEOUT_EVIDENCE.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/phase_h7a_5_closeout_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/authorizations/PA-0025.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/RED_TEAM_FINDINGS_REGISTER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": ".github/workflows/control-gates.yml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-009",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          "content/**",
+          "docs/archive/**",
+          ".github/CODEOWNERS",
+          ".github/dependabot.yml",
+          ".github/workflows/dependency-review.yml",
+          ".github/workflows/codeql.yml",
+          ".github/workflows/web-ci.yml",
+          ".github/workflows/mobile-ci.yml"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "opus5_read_only_exact_head_independent_leg",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "CI_CHANGE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0025"
+          ],
+          "revoked": true,
+          "revocation_evidence": "Superseded by PA-0027 (companion pre-authorization; H7A-5 merged as PR #150 at b800a00; owner Option-B direction)"
+        }
+      },
+      "PA-0027": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0027",
+        "evidence_id": "issue-137-comment-5238006617",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 137,
+        "base_branch": "main",
+        "base_sha": "b800a00171d488aab5f19eaabeac3ae94d84651d",
+        "lane": "Control / Infrastructure preauthorization for a Product / QA companion (owner mid-gate direction, H7A-5)",
+        "expiry": "2026-08-24",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0027.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/phase_h7a_c0_companion_preauthorization_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/phase_h7a_c1_web_readme_companion_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/authorizations/PA-0026.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "apps/web/README.md",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "scripts/**",
+          "policy/**",
+          "content/**",
+          "docs/archive/**",
+          ".github/**",
+          "apps/web/src/**",
+          "apps/web/package.json",
+          "apps/web/package-lock.json",
+          "apps/mobile/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "opus5_read_only_exact_head_independent_leg",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0026"
+          ],
+          "revoked": true,
+          "revocation_evidence": "Revoked by PA-0029 under owner authorizations issue-137-comment-5247864634 and issue-70-comment-5247850538 (revoke-now decision, 2026-08-11); defect record: issue-70-comment-5247694567"
+        }
+      },
+      "PA-0028": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0028",
+        "evidence_id": "issue-70-comment-5247694567",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 70,
+        "base_branch": "main",
+        "base_sha": "c58199b3f2e00cce6d6d70a6980ccab9b7beba90",
+        "lane": "Control / Infrastructure (authority-chain reconciliation records, append-only)",
+        "expiry": "2026-08-24",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0028.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0021.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/AUTHORITY_AND_SUPERSESSION_INDEX.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/evidence/H7A_CLOSEOUT_ACCURACY_AMENDMENT.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/phase_h7a_authority_chain_reconciliation_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          "content/**",
+          ".github/**",
+          "docs/archive/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "opus5_read_only_exact_head_independent_leg",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0021"
+          ],
+          "revoked": false,
+          "revocation_evidence": null
+        }
+      },
+      "PA-0029": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0029",
+        "evidence_id": "issue-137-comment-5247864634",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 137,
+        "base_branch": "main",
+        "base_sha": "45a55db0f19870ba5affebbf7610160c7f6f09b0",
+        "lane": "Control / Infrastructure (PA-0027 revocation carrier; narrowing only; issue stays closed)",
+        "expiry": "2026-08-12",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0029.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0027.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/AUTHORITY_AND_SUPERSESSION_INDEX.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/phase_pa0027_revocation_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          "content/**",
+          ".github/**",
+          "docs/archive/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "opus5_read_only_exact_head_independent_leg",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0027"
+          ],
+          "revoked": false,
+          "revocation_evidence": null
+        }
+      }
+    },
+    "negative_records": {
+      "unknown_review_class": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0028",
+        "evidence_id": "issue-70-comment-5247694567",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 70,
+        "base_branch": "main",
+        "base_sha": "c58199b3f2e00cce6d6d70a6980ccab9b7beba90",
+        "lane": "Control / Infrastructure (authority-chain reconciliation records, append-only)",
+        "expiry": "2026-08-24",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0028.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0021.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/AUTHORITY_AND_SUPERSESSION_INDEX.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/evidence/H7A_CLOSEOUT_ACCURACY_AMENDMENT.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/phase_h7a_authority_chain_reconciliation_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          "content/**",
+          ".github/**",
+          "docs/archive/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "sonnet6_speculative_review_leg",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0021"
+          ],
+          "revoked": false,
+          "revocation_evidence": null
+        }
+      },
+      "unknown_lane_base": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0028",
+        "evidence_id": "issue-70-comment-5247694567",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 70,
+        "base_branch": "main",
+        "base_sha": "c58199b3f2e00cce6d6d70a6980ccab9b7beba90",
+        "lane": "Experimental / Unbounded (free text)",
+        "expiry": "2026-08-24",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0028.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0021.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/AUTHORITY_AND_SUPERSESSION_INDEX.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/evidence/H7A_CLOSEOUT_ACCURACY_AMENDMENT.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/phase_h7a_authority_chain_reconciliation_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          "content/**",
+          ".github/**",
+          "docs/archive/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "opus5_read_only_exact_head_independent_leg",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0021"
+          ],
+          "revoked": false,
+          "revocation_evidence": null
+        }
+      },
+      "lane_descriptor_without_parenthetical": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0028",
+        "evidence_id": "issue-70-comment-5247694567",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 70,
+        "base_branch": "main",
+        "base_sha": "c58199b3f2e00cce6d6d70a6980ccab9b7beba90",
+        "lane": "Control / Infrastructure appended free text",
+        "expiry": "2026-08-24",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0028.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0021.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/AUTHORITY_AND_SUPERSESSION_INDEX.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/evidence/H7A_CLOSEOUT_ACCURACY_AMENDMENT.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/phase_h7a_authority_chain_reconciliation_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          "content/**",
+          ".github/**",
+          "docs/archive/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "opus5_read_only_exact_head_independent_leg",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0021"
+          ],
+          "revoked": false,
+          "revocation_evidence": null
+        }
+      },
+      "lane_nested_parentheses": {
+        "schema_version": "1.0.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0028",
+        "evidence_id": "issue-70-comment-5247694567",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 70,
+        "base_branch": "main",
+        "base_sha": "c58199b3f2e00cce6d6d70a6980ccab9b7beba90",
+        "lane": "Control / Infrastructure ((nested))",
+        "expiry": "2026-08-24",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0028.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0021.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/AUTHORITY_AND_SUPERSESSION_INDEX.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/evidence/H7A_CLOSEOUT_ACCURACY_AMENDMENT.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/phase_h7a_authority_chain_reconciliation_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          "content/**",
+          ".github/**",
+          "docs/archive/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "opus5_read_only_exact_head_independent_leg",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0021"
+          ],
+          "revoked": false,
+          "revocation_evidence": null
+        }
+      },
+      "unknown_schema_version": {
+        "schema_version": "1.3.0",
+        "policy_version": "1.0.0",
+        "authorization_id": "PA-0028",
+        "evidence_id": "issue-70-comment-5247694567",
+        "repository": "Zest-LeadGen/contractoros-california",
+        "issue": 70,
+        "base_branch": "main",
+        "base_sha": "c58199b3f2e00cce6d6d70a6980ccab9b7beba90",
+        "lane": "Control / Infrastructure (authority-chain reconciliation records, append-only)",
+        "expiry": "2026-08-24",
+        "developer_principal": "danidon-wq",
+        "approver_principals": [
+          "Zest-LeadGen"
+        ],
+        "allowed_paths": [
+          {
+            "rule_id": "ALLOW-001",
+            "pattern": "docs/project-control/authorizations/PA-0028.json",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-002",
+            "pattern": "docs/project-control/authorizations/PA-0021.json",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-003",
+            "pattern": "docs/project-control/DECISION_LOG.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-004",
+            "pattern": "docs/project-control/DEVELOPMENT_LEDGER.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-005",
+            "pattern": "docs/project-control/AUTHORITY_AND_SUPERSESSION_INDEX.md",
+            "change_kinds": [
+              "modify"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-006",
+            "pattern": "docs/project-control/evidence/H7A_CLOSEOUT_ACCURACY_AMENDMENT.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-007",
+            "pattern": "docs/project-control/phase_h7a_authority_chain_reconciliation_report.md",
+            "change_kinds": [
+              "add"
+            ]
+          },
+          {
+            "rule_id": "ALLOW-008",
+            "pattern": "docs/project-control/state/contractoros-state.yaml",
+            "change_kinds": [
+              "modify"
+            ]
+          }
+        ],
+        "forbidden_paths": [
+          "apps/**",
+          "scripts/**",
+          "policy/**",
+          "content/**",
+          ".github/**",
+          "docs/archive/**"
+        ],
+        "required_checks": [
+          "contractoros-control-gates"
+        ],
+        "review_classes": [
+          "opus5_read_only_exact_head_independent_leg",
+          "owner_human_approval"
+        ],
+        "owner_trigger_categories": [
+          "NONE"
+        ],
+        "classifications": {
+          "dependency": "NONE",
+          "build": "NONE",
+          "release": "NONE",
+          "data": "NONE",
+          "security": "NONE"
+        },
+        "supersession": {
+          "supersedes": [
+            "PA-0021"
+          ],
+          "revoked": false,
+          "revocation_evidence": null
+        }
+      }
+    }
   }
 }
