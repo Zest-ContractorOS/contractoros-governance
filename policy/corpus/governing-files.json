@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "corpus_version": "1.7.0",
+  "corpus_version": "1.8.0",
   "document_id": "COS-H1-DOC-GOVERNING-FILES",
   "document_class": "GOVERNING_FILE_MANIFEST",
   "normative": true,
@@ -1050,7 +1050,7 @@
         "H1-B1A-G-IMPLEMENTATION-DESIGN-2026-07-31-R1"
       ],
       "implementation_authority": "NONE",
-      "notes": "H1-B2 instantiation of ART-FUTURE-FIXTURE; embedded prompt-profile and corpus-mutation fixtures."
+      "notes": "H1-B2 instantiation of ART-FUTURE-FIXTURE; embedded prompt-profile and corpus-mutation fixtures. Extended (corpus 1.8.0, product issue #154): adds embedded phase-authorization conformance fixtures (29 vendored California PA records with source provenance, plus negative records); existing fixtures unchanged."
     },
     {
       "artifact_id": "ART-H1B2-028",
@@ -1082,7 +1082,7 @@
         "H1-B1A-G-IMPLEMENTATION-DESIGN-2026-07-31-R1"
       ],
       "implementation_authority": "NONE",
-      "notes": "H1-B2 instantiation of ART-FUTURE-EXPECTED_ORACLE; immutable expected evidence incl. DEFECT_1-4 regressions."
+      "notes": "H1-B2 instantiation of ART-FUTURE-EXPECTED_ORACLE; immutable expected evidence incl. DEFECT_1-4 regressions. Extended append-only (corpus 1.8.0, product issue #154): adds schema_conformance_probes for phase-authorization 1.2.0 (29 positive records, 5 negative rejections); the original H1-B2 probe list is byte-identical."
     },
     {
       "artifact_id": "ART-H1B2-029",
@@ -1114,7 +1114,7 @@
         "H1-B1A-G-IMPLEMENTATION-DESIGN-2026-07-31-R1"
       ],
       "implementation_authority": "NONE",
-      "notes": "H1-B2 instantiation of ART-FUTURE-TEST; fail-closed adversarial probe runner."
+      "notes": "H1-B2 instantiation of ART-FUTURE-TEST; fail-closed adversarial probe runner. Extended (corpus 1.8.0, product issue #154): additionally runs schema_conformance_probes (embedded-fixture instance validation against a named schema); existing probe semantics unchanged."
     },
     {
       "artifact_id": "ART-H1B3-030",
@@ -1223,7 +1223,7 @@
       "normative_status": "NORMATIVE",
       "owner": "Zest-LeadGen",
       "policy_owner": "Zest-LeadGen",
-      "schema_or_version_reference": "phase-authorization 1.1.0 (H5-D, product issue #118)",
+      "schema_or_version_reference": "phase-authorization 1.2.0 (COSST 2026-08-24 nonconformance cure, product issue #154)",
       "supersession_policy": "EXPLICIT_LINEAGE_REQUIRED",
       "introduced_or_current_gate": "H2_H3_BATCH",
       "change_control_gate": "H1_B1A_G",
@@ -1242,7 +1242,7 @@
         "H1-B1A-G-IMPLEMENTATION-DESIGN-2026-07-31-R1"
       ],
       "implementation_authority": "NONE",
-      "notes": "H3 machine-readable default-deny phase-authorization contract (issue #60). 1.1.0 (H5-D, product issue #118): adds delete/relocate change kinds and the exact-path 'to' field; explicit lineage recorded in the schema $comment; 1.0.0 records remain valid."
+      "notes": "H3 machine-readable default-deny phase-authorization contract (issue #60). 1.1.0 (H5-D, product issue #118): adds delete/relocate change kinds and the exact-path 'to' field; explicit lineage recorded in the schema $comment; 1.0.0 records remain valid. 1.2.0 (COSST 2026-08-24 nonconformance cure, product issue #154): adds the review class 'opus5_read_only_exact_head_independent_leg' and widens lane to admit base-lane values carrying a terminal parenthetical descriptor; explicit lineage recorded in the schema $comment; all records valid under 1.0.0/1.1.0 remain valid."
     }
   ],
   "dependency_impact_entries": [

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "ContractorOS machine-readable phase authorization (H3 issue #60 contract; 1.1.0 H5-D extensions, issue #118)",
-  "$comment": "Lineage (EXPLICIT_LINEAGE_REQUIRED): 1.1.0 (H5-D, product issue #118, owner authorization issue-118-comment-5233703034) adds change_kinds 'delete' and 'relocate' plus the exact-path 'to' field for relocate rules, and widens schema_version to an enum. All 1.0.0 records remain valid unchanged. 1.1.0 also resolves a 1.0.0 contradiction: the change_kinds description promised exact-path delete rules while the enum forbade the 'delete' kind.",
+  "title": "ContractorOS machine-readable phase authorization (H3 issue #60 contract; 1.1.0 H5-D extensions, issue #118; 1.2.0 authorization-vocabulary widening, issue #154)",
+  "$comment": "Lineage (EXPLICIT_LINEAGE_REQUIRED): 1.1.0 (H5-D, product issue #118, owner authorization issue-118-comment-5233703034) adds change_kinds 'delete' and 'relocate' plus the exact-path 'to' field for relocate rules, and widens schema_version to an enum. All 1.0.0 records remain valid unchanged. 1.1.0 also resolves a 1.0.0 contradiction: the change_kinds description promised exact-path delete rules while the enum forbade the 'delete' kind. 1.2.0 (COSST 2026-08-24 nonconformance cure, product issue #154, owner authorization issue-154-comment-PENDING — ID to be patched before independent review) adds the review class 'opus5_read_only_exact_head_independent_leg' and widens lane to admit a base lane carrying a descriptor that ends in a parenthetical qualifier (grammar: base lane, optional parenthesis-free descriptor phrase, terminal parenthetical), matching authorization records PA-0022..PA-0029 in Zest-LeadGen/contractoros-california. All records valid under 1.0.0/1.1.0 remain valid unchanged.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -12,7 +12,7 @@
     "owner_trigger_categories", "classifications", "supersession"
   ],
   "properties": {
-    "schema_version": { "enum": ["1.0.0", "1.1.0"] },
+    "schema_version": { "enum": ["1.0.0", "1.1.0", "1.2.0"] },
     "policy_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
     "authorization_id": { "type": "string", "pattern": "^PA-[0-9]{4}$" },
     "evidence_id": {
@@ -23,7 +23,13 @@
     "issue": { "type": "integer", "minimum": 1 },
     "base_branch": { "const": "main" },
     "base_sha": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
-    "lane": { "enum": ["Control / Infrastructure", "Product / QA", "Dependency"] },
+    "lane": {
+      "anyOf": [
+        { "enum": ["Control / Infrastructure", "Product / QA", "Dependency"] },
+        { "type": "string", "pattern": "^(Control / Infrastructure|Product / QA|Dependency)( [^()]+)? \\([^()]+\\)$" }
+      ],
+      "description": "A bare base lane, or (1.2.0) a base lane carrying a descriptor that ends in a parenthetical qualifier; the descriptor phrase and the parenthetical must not contain parentheses of their own. Free-text lanes that do not start with a base lane remain forbidden."
+    },
     "expiry": { "type": "string", "format": "date", "description": "Authorization is void for PRs opened after this date" },
     "developer_principal": { "const": "danidon-wq" },
     "approver_principals": {
@@ -58,7 +64,7 @@
     },
     "review_classes": {
       "type": "array", "minItems": 1, "uniqueItems": true,
-      "items": { "enum": ["owner_directed_disclosed_nonindependent", "independent_fresh_context", "owner_human_approval"] }
+      "items": { "enum": ["owner_directed_disclosed_nonindependent", "independent_fresh_context", "owner_human_approval", "opus5_read_only_exact_head_independent_leg"] }
     },
     "owner_trigger_categories": {
       "type": "array", "minItems": 1, "uniqueItems": true,
